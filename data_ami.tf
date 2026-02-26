@@ -18,8 +18,17 @@ data "aws_ami" "ami_1" {
   
 }
 
+data "aws_region" "name" {  
+}
+
 output "aws_ami" {
 
     value = data.aws_ami.ami_1.id
   
 }
+
+output "aws_region" {
+    value = data.aws_region.name
+  
+}
+
